@@ -1,23 +1,23 @@
 # Barbarian
 
 
-|  Unmodded          |       Unmodded           |  Refinements
-|--------------------|--------------------------|------------------------------------------
-| Power Attack       |  X                       |  X
-| Critical Strike    |  X                       |  X (requires: Power Attack)
-| Smite              |  X                       |
-| Deathblow          |  X                       |  X
-| Greater Deathblow  |  X (requires: deathblow) |  X                    
-| Whirlwind          |  X                       |  X
-| Greater Whirlwind  |  X (requires: Whirlwind) |
-| War Cry            |  X                       |  X
-| Hardiness          |  X                       |  X
-| Resist Magic       |  X                       |  X
-| Tireless Rage      |                          |  X
-| Greater War Cry    |                          |  X (requires: War Cry)
-| Hardened Skin      |                          |  X (requires: Hardiness)
-| Resistant Skin     |                          |  X (requires: Resist Magic)
-| Toughness          |                          |  X
+|                    |       Unmodded           |max|  Refinements                     |max| modified
+|--------------------|--------------------------|---|----------------------------------|---|---------
+| Power Attack       |  X                       | * |  X                               | * |
+| Critical Strike    |  X (requires: Power Att) | * |  X (requires: Power Attack)      | * |
+| Smite              |  X (requires crit strk)  | 1 |                                  |   |
+| Deathblow          |  X                       | * |  X                               | * |
+| Greater Deathblow  |  X (requires: deathblow) | * |  X                               | * |
+| Whirlwind          |  X                       | * |  X                               | * |
+| Greater Whirlwind  |  X (requires: Whirlwind) | * |                                  | * |
+| War Cry            |  X                       | * |  X                               | * |
+| Hardiness          |  X                       | * |  X                               | * |
+| Resist Magic       |  X                       | * |  X                               | * |
+| Tireless Rage      |                          |   |  X                               | 3 |
+| Greater War Cry    |                          |   |  X (requires: War Cry)           | 1 |
+| Hardened Skin      |                          |   |  X (requires: Hardiness)         | 3 |
+| Resistant Skin     |                          |   |  X (requires: Resist Magic)      | 3 |
+| Toughness          |                          |   |  X                               | 5 |
 
 # Ranger
 
