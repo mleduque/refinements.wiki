@@ -34,7 +34,7 @@
 | Critical Strike    |  X                            | * |  X (requires: Power Attack)      | * | 
 | Smite              |  X                            | 1 |  X                               | 1 | 
 | Hardiness          |  X                            | * |  X                               | * |   
-| War Cry            |  X                            | * |  X (requires: War Cry)           | * |
+| War Cry            |  X                            | * |  X                               | * |
 | Tracking           |  X                            | 1 |  X                               | 1 |    X
 | Endurance          |                               |   |  X                               | 1 |   
 | Improved Ambidex.  |                               |   |  X                               | 1 |   
