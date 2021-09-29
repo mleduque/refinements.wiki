@@ -23,23 +23,23 @@
 
 ## Base
 
-|  Unmodded          |       Unmodded           |  Refinements
-|--------------------|--------------------------|------------------------------------------
-| Whirlwind          |  X                       |  X
-| Greater Whirlwind  |  X (requires: Whirlwind) |
-| Deathblow          |  X                       |
-| Greater Deathblow  |  X (requires: deathblow) |
-| Resist Magic       |  X                       |  X
-| Power Attack       |  X                       |  X
-| Critical Strike    |  X                       |  X (requires: Power Attack)
-| Smite              |  X                       |
-| Hardiness          |  X                       |  X
-| War Cry            |  X                       |  X (requires: War Cry)
-| Tracking           |  X                       |  X
-| Endurance          |                          |  X
-| Improved Ambidex.  |                          |  X
-| Toughness          |                          |  X
-| Racial Nemesis     |                          |  X
+|                    |       Unmodded                |max|  Refinements                     |max| modified
+|--------------------|-------------------------------|---|----------------------------------|---|---------
+| Whirlwind          |  X                            | * |  X                               | * |   
+| Greater Whirlwind  |  X (requires: Whirlwind)      | * |                                  | * |
+| Deathblow          |  X                            | * |                                  |   |
+| Greater Deathblow  |  X (requires: deathblow)      | * |                                  |   |
+| Resist Magic       |  X                            | * |  X                               | * |   
+| Power Attack       |  X                            | * |  X                               | * |   
+| Critical Strike    |  X                            | * |  X (requires: Power Attack)      | * | 
+| Smite              |  X                            | 1 |  X                               | 1 | 
+| Hardiness          |  X                            | * |  X                               | * |   
+| War Cry            |  X                            | * |  X (requires: War Cry)           | * |
+| Tracking           |  X                            | 1 |  X                               | 1 |    X
+| Endurance          |                               |   |  X                               | 1 |   
+| Improved Ambidex.  |                               |   |  X                               | 1 |   
+| Toughness          |                               |   |  X                               | 5 |   
+| Racial Nemesis     |                               |   |  X                               | 1 |   
 
 ## Archer
 
