@@ -89,3 +89,28 @@ Notes:
 Notes:
  - in unmodded, identical to base ranger
  - compared to (refinements) base ranger, loses improved war cry and gains shadow pool
+
+## Beastmaster
+
+|                    |       Unmodded                |max|  Refinements                     |max| modified
+|--------------------|-------------------------------|---|----------------------------------|---|---------
+| Whirlwind          |  X                            | * |  X                               | * |   
+| Greater Whirlwind  |  X (requires: Whirlwind)      | * |                                  | * |
+| Deathblow          |  X                            | * |                                  |   |
+| Greater Deathblow  |  X (requires: deathblow)      | * |                                  |   |
+| Resist Magic       |  X                            | * |  X                               | * |   
+| Power Attack       |  X                            | * |  X                               | * |   
+| Critical Strike    |  X                            | * |  X (requires: Power Attack)      | * | 
+| Smite              |  X                            | 1 |  X                               | 1 | 
+| Hardiness          |  X                            | * |  X                               | * |   
+| War Cry            |  X                            | * |                                  | * |
+| Tracking           |  X                            | 1 |  X                               | 1 |    X
+| Endurance          |                               |   |  X                               | 1 |   
+| Improved Ambi   .  |                               |   |  X                               | 1 |
+| Toughness          |                               |   |  X                               | 5 |   
+| Racial Nemesis     |                               |   |  X                               | 1 | 
+| Animal Affinity    |                               |   |  X                               | 1 |
+
+Notes:
+ - in unmodded, identical to base ranger
+ - compared to (refinements) base ranger, loses improved war cry and gains animal affinity
