@@ -3,23 +3,23 @@
 # Barbarian
 
 
-|                    |       Unmodded           |max|  Refinements                     |max| modified
-|--------------------|--------------------------|---|----------------------------------|---|---------
-| Power Attack       |  X                       | * |  X                               | * |
-| Critical Strike    |  X (requires: Power Att) | * |  X (requires: Power Attack)      | * |
-| Smite              |  X (requires crit strk)  | 1 |                                  |   |
-| Deathblow          |  X                       | * |  X                               | * |
-| Greater Deathblow  |  X (requires: deathblow) | * |  X                               | * |
-| Whirlwind          |  X                       | * |  X                               | * |
-| Greater Whirlwind  |  X (requires: Whirlwind) | * |                                  | * |
-| War Cry            |  X                       | * |  X                               | * |
-| Hardiness          |  X                       | * |  X                               | * |
-| Resist Magic       |  X                       | * |  X                               | * |
-| Tireless Rage      |                          |   |  X                               | 3 |
-| Greater War Cry    |                          |   |  X (requires: War Cry)           | 1 |
-| Hardened Skin      |                          |   |  X (requires: Hardiness)         | 3 |
-| Resistant Skin     |                          |   |  X (requires: Resist Magic)      | 3 |
-| Toughness          |                          |   |  X                               | 5 |
+|                    |       Unmodded           |max|         ||  Refinements                     |max|         || modified
+|--------------------|--------------------------|---|---------||----------------------------------|---|---------||---------
+| Power Attack       |  X                       | * | SPCL906 ||  X                               | * |         ||
+| Critical Strike    |  X (requires: Power Att) | * | SPCL905 ||  X (requires: Power Attack)      | * |         ||
+| Smite              |  X (requires crit strk)  | 1 | SPCL909 ||                                  |   |         ||
+| Deathblow          |  X                       | * | SPCL902 ||  X                               | * |         ||
+| Greater Deathblow  |  X (requires: deathblow) | * | SPCL903 ||  X                               | * |         ||
+| Whirlwind          |  X                       | * | SPCL900 ||  X                               | * |         ||
+| Greater Whirlwind  |  X (requires: Whirlwind) | * | SPCL901 ||                                  | * |         ||
+| War Cry            |  X                       | * | SPCL908 ||  X                               | * |         ||
+| Hardiness          |  X                       | * | SPCL907 ||  X                               | * |         ||
+| Resist Magic       |  X                       | * | SPCL904 ||  X                               | * |         ||
+| Tireless Rage      |                          |   |         ||  X                               | 3 | TG#TLES ||
+| Greater War Cry    |                          |   |         ||  X (requires: War Cry)           | 1 | TG#GCRY ||
+| Hardened Skin      |                          |   |         ||  X (requires: Hardiness)         | 3 | TG#HSKI ||
+| Resistant Skin     |                          |   |         ||  X (requires: Resist Magic)      | 3 | TG#RSKI ||
+| Toughness          |                          |   |         ||  X                               | 5 | TG#TOUG ||
 
 # Ranger
 
