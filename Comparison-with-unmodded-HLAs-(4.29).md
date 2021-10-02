@@ -69,28 +69,27 @@ Notes:
 
 ## Stalker
 
-|                    |       Unmodded                |max|  Refinements                     |max| modified
-|--------------------|-------------------------------|---|----------------------------------|---|---------
-| Whirlwind          |  X                            | * |  X                               | * |   
-| Greater Whirlwind  |  X (requires: Whirlwind)      | * |                                  | * |
-| Deathblow          |  X                            | * |                                  |   |
-| Greater Deathblow  |  X (requires: deathblow)      | * |                                  |   |
-| Resist Magic       |  X                            | * |  X                               | * |   
-| Power Attack       |  X                            | * |  X                               | * |   
-| Critical Strike    |  X                            | * |  X (requires: Power Attack)      | * | 
-| Smite              |  X                            | 1 |  X                               | 1 | 
-| Hardiness          |  X                            | * |  X                               | * |   
-| War Cry            |  X                            | * |                                  | * |
-| Tracking           |  X                            | 1 |  X                               | 1 |    X
-| Endurance          |                               |   |  X                               | 1 |   
-| Improved Ambi   .  |                               |   |  X                               | 1 |
-| Toughness          |                               |   |  X                               | 5 |   
-| Racial Nemesis     |                               |   |  X                               | 1 | 
-| Shadow Pool        |                               |   |  X                               | 5 |
+|                    |       Unmodded              |max|         | |  Refinements                     |max|         | | modified
+|--------------------|-----------------------------|---|---------|-|----------------------------------|---|---------|-|---------
+| Whirlwind          |  X                          | * | SPCL900 | |  X                               | * |         | |   
+| Greater Whirlwind  |  X (requires: Whirlwind)    | * | SPCL901 | |                                  |   |         | |
+| Deathblow          |  X                          | * | SPCL902 | |                                  |   |         | |
+| Greater Deathblow  |  X (requires: deathblow)    | * | SPCL903 | |                                  |   |         | |
+| Resist Magic       |  X                          | * | SPCL904 | |  X                               | * |         | |   
+| Power Attack       |  X                          | * | SPCL906 | |  X                               | * |         | |   
+| Critical Strike    |  X                          | * | SPCL905 | |  X (requires: Power Attack)      | * |         | | 
+| Smite              |  X                          | 1 | SPCL909 | |  X                               | 1 |         | | 
+| Hardiness          |  X                          | * | SPCL907 | |  X                               | * |         | |   
+| Tracking           |  X                          | 1 | SPCL922 | |  X                               | 1 |         | | Add uncover 40'
+| Endurance          |                             |   |         | |  X                               | 1 | TG#ENDU | |   
+| Improved Ambidex.  |                             |   |         | |  X                               | 1 | TG#AMBI | |   
+| Toughness          |                             |   |         | |  X                               | 5 | TG#TOUG | |   
+| Racial Nemesis     |                             |   |         | |  X                               | 1 | TB#HATE | |   
+| Shadow Pool        |                             |   |         | |  X                               | 5 | TG#STAL | |
 
 Notes:
  - in unmodded, identical to base ranger
- - compared to (refinements) base ranger, loses improved war cry and gains shadow pool
+ - compared to (refinements) base ranger, loses war cry and gains shadow pool
 
 ## Beastmaster
 
