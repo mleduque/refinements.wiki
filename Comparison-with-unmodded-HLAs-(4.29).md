@@ -116,27 +116,27 @@ Notes:
 
 # Sorcerer
 
-|                       |       Unmodded                |max|  Refinements                     |max| modified
-|--------------------   |-------------------------------|---|----------------------------------|---|---------
-| Bonus lvl 6 slot      |  X                            | * |                                  |   |   
-| Bonus lvl 7 slot      |  X                            | * |                                  |   |
-| Bonus lvl 8 slot      |  X                            | * |                                  |   |
-| Comet                 |  X                            | * |                                  |   |
-| Dragon Breath         |  X                            | * |                                  |   |   
-| Energy Blades         |  X                            | * |                                  |   |   
-| Improved Alacrity     |  X                            | * |                                  |   | 
-| Summ. (Dark) Planetar |  X                            | 1 |                                  |   | 
-| Energy Storm          |                               |   |  X (requires: Shockwave)         | 1 |   
-| Shockwave             |                               |   |  X (requires: Casting by Intent) | 3 |
-| Aura Cleansing        |                               |   |  X (requires: Spl Cast. Spd Inc  | 1 |
-| Resist Magic          |                               |   |  X                               | |
-| Channel Magic         |                               |   |  X (requires: Resist Magic)      | 3 |   
-| Aqua Mortis     .     |                               |   |  X (conflicts: Scion of Storms)  | 3 |
-| Idol of Frost         |                               |   |  X (conflicts: Spirit of Flame   | 3 |   
-| Scion of Storms       |                               |   |  X (conflicts: Aqua Mortis)      | 3 | 
-| Spirit of Flame       |                               |   |  X (conflicts: Idol of Frost)    | 3 |
-| Spell Restoration     |                               |   |  X (requires: Inner Focus)       |  | 
-| Shatter Magic         |                               |   |  X (requires: Inner Focus)       |  |
-| Spell Casting Spd Inc |                               |   |  X (requires: Casting by Intent) |  |
-| Casting by Intent     |                               |   |  X (requires: Inner Focus)       |  | 
-| Inner Focus           |                               |   |  X                               | 1 |
+|                       |       Unmodded             |max|         | |  Refinements                     |max|        | | modified
+|--------------------   |----------------------------|---|---------|-|----------------------------------|---|--------|-|---------
+| Bonus lvl 6 slot      |  X                         | * | SPWI928 | |                                  |   |        | | ?
+| Bonus lvl 7 slot      |  X                         | * | SPWI929 | |                                  |   |        | | ?
+| Bonus lvl 8 slot      |  X                         | * | SPWI930 | |                                  |   |        | | ?
+| Comet                 |  X                         | * | SPWI925 | |                                  |   |        | | ?
+| Dragon Breath         |  X                         | * | SPWI922 | |                                  |   |        | | ?
+| Energy Blades         |  X                         | * | SPWI920 | |                                  |   |        | | ?
+| Improved Alacrity     |  X                         | * | SPWI921 | |                                  |   |        | | ?
+| Summ. (Dark) Planetar |  X                         | 1 | SPWI923 | |                                  |   |        | | ?
+| Energy Storm          |                            |   |         | |  X (req: Shockwave)              | 1 | TG#ENES| |
+| Shockwave             |                            |   |         | |  X (req: Casting by Intent)      | 3 | TG#SHOC| |
+| Aura Cleansing        |                            |   |         | |  X (req: Spl Cast. Spd Inc       | 1 | LI#AUCL| |
+| Resist Magic          |                            |   |         | |  X                               | 20| TG#SRES| |
+| Channel Magic         |                            |   |         | |  X (req: Resist Magic)           | 3 | TG#CHAM| |
+| Aqua Mortis     .     |                            |   |         | |  X (confl: Scion of Storms)      | 3 | TG#AQUA| |
+| Idol of Frost         |                            |   |         | |  X (confl: Spirit of Flame       | 3 | TG#IDOF| |
+| Scion of Storms       |                            |   |         | |  X (confl: Aqua Mortis)          | 3 | TG#SCST| |
+| Spirit of Flame       |                            |   |         | |  X (confl: Idol of Frost)        | 3 | TG#SPOF| |
+| Spell Restoration     |                            |   |         | |  X (req: Inner Focus)            | 3 | TG#SSPR| |
+| Shatter Magic         |                            |   |         | |  X (req: Inner Focus)            | 20| TG#SSHA| |
+| Spell Casting Spd Inc |                            |   |         | |  X (req: Casting by Intent)      | 3 | TG#SPSP| |
+| Casting by Intent     |                            |   |         | |  X (req: Inner Focus)            | 1 | TG#CAAW| |
+| Inner Focus           |                            |   |         | |  X                               | 1 | TG#SINF| |
