@@ -22,6 +22,11 @@
 | Toughness          |                          |   |         | |  X                               | 5 | TG#TOUG | |
 
 # Ranger
+### Summary
+- Removes Greater Whirlwind and Deathblow (with greater Deathblow)
+- Adds Toughness, Endurance and Racial Nemesis
+- Adds a unique HLA to each kit (including base)
+
 
 ## Base
 
@@ -118,9 +123,12 @@ Notes:
 
 Refinements
  - Removes Greater Whirlwind and Deathblow (with greater Deathblow)
- - Adds Toughness, Endurance, Improved Ambidextry and Racial Nemesis
+ - Adds Toughness, Endurance, Improved Ambidexterity and Racial Nemesis
 
 # Sorcerer
+
+### Summary
+Removes _all_ original HLAs and replace them with Sorcerer specific ones.
 
 ## Base
 
