@@ -139,6 +139,27 @@ Notes:
  - unmodded, identical to base Mage
  - compared to refinements base Mage, loses Summon (Dark) Planetar and gains Reveal
 
+## Enchanter
+|                       |       Unmodded             |max|         | |  Refinements                     |max|         | | modified
+|--------------------   |----------------------------|---|---------|-|----------------------------------|---|-------- |-|---------
+| Bonus lvl 6 slot      |  X                         | * | SPWI928 | |                                  |   |         | |
+| Bonus lvl 7 slot      |  X                         | * | SPWI929 | |                                  |   |         | |
+| Bonus lvl 8 slot      |  X                         | * | SPWI930 | |                                  |   |         | |
+| Comet                 |  X                         | * | SPWI925 | |                                  |   |         | | 
+| Dragon Breath         |  X                         | * | SPWI922 | |                                  |   |         | | 
+| Improved Alacrity     |  X                         | * | SPWI921 | | X                                |   |         | | description change
+| Summ. (Dark) Planetar |  X                         | 1 | SPWI923 | | X                                |   |         | | 
+| Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
+| Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
+| Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Aegis                 |                            |   |         | | X                                | 1 | TG#AEGI | |
+| Foresight             |                            |   |         | | X                                | 1 | TG#FORS | |
+| Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
+| Spell Worm            |                            |   |         | | X                                | 1 | CA#SPWO | |
+Notes:
+ - unmodded, identical to base Mage
+ - compared to refinements base Mage, loses Energy Blades and gains Spell Worm
+
 # Ranger
 ### Summary
 - Removes Greater Whirlwind and Deathblow (with greater Deathblow)
