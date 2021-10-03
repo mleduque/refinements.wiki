@@ -187,6 +187,30 @@ Notes:
  - unmodded, identical to base Mage
  - compared to refinements base Mage, loses nothing(!) and gains Comet and Malavon's Fury
 
+## Necromancer
+|                       |       Unmodded             |max|         | |  Refinements                     |max|         | | modified
+|--------------------   |----------------------------|---|---------|-|----------------------------------|---|-------- |-|---------
+| Bonus lvl 6 slot      |  X                         | * | SPWI928 | |                                  |   |         | |
+| Bonus lvl 7 slot      |  X                         | * | SPWI929 | |                                  |   |         | |
+| Bonus lvl 8 slot      |  X                         | * | SPWI930 | |                                  |   |         | |
+| Comet                 |  X                         | * | SPWI925 | |                                  |   |         | | 
+| Dragon Breath         |  X                         | * | SPWI922 | |                                  |   |         | | 
+| Energy Blades         |  X                         | * | SPWI920 | | X                                |   |         | | 
+| Improved Alacrity     |  X                         | * | SPWI921 | | X                                |   |         | | description change
+| Summ. (Dark) Planetar |  X                         | 1 | SPWI923 | | X                                |   |         | | 
+| Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
+| Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
+| Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Death Field           |                            |   |         | | X                                | 1 | TG#DTHF | |
+| Aegis                 |                            |   |         | | X                                | 1 | TG#AEGI | |
+| Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
+| Create Boneguard      |                            |   |         | | X                                | 1 | TG#BONE | |
+| Dark Pact             |                            |   |         | | X                                | 1 | TG#DARP | |
+Notes:
+ - unmodded, identical to base Mage
+ - compared to refinements base Mage, loses Foresight and gains Create Boneguard and Dark Pact
+
+
 # Ranger
 ### Summary
 - Removes Greater Whirlwind and Deathblow (with greater Deathblow)
