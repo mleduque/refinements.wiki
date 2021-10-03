@@ -71,12 +71,35 @@
 Note:
  - unmodded, identical to base Mage
  - compared to refinements base Mage, gains Rune of Immunity
+
+## Illusionist
+|                       |       Unmodded             |max|         | |  Refinements                     |max|         | | modified
+|--------------------   |----------------------------|---|---------|-|----------------------------------|---|-------- |-|---------
+| Bonus lvl 6 slot      |  X                         | * | SPWI928 | |                                  |   |         | |
+| Bonus lvl 7 slot      |  X                         | * | SPWI929 | |                                  |   |         | |
+| Bonus lvl 8 slot      |  X                         | * | SPWI930 | |                                  |   |         | |
+| Comet                 |  X                         | * | SPWI925 | |                                  |   |         | | 
+| Dragon Breath         |  X                         | * | SPWI922 | |                                  |   |         | | 
+| Energy Blades         |  X                         | * | SPWI920 | | X                                |   |         | | 
+| Improved Alacrity     |  X                         | * | SPWI921 | | X                                |   |         | | description change
+| Summ. (Dark) Planetar |  X                         | 1 | SPWI923 | | X                                |   |         | | 
+| Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
+| Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
+| Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Aegis                 |                            |   |         | | X                                | 1 | TG#AEGI | |
+| Foresight             |                            |   |         | | X                                | 1 | TG#FORS | |
+| Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
+| Mirrored Clones       |                            |   |         | | X                                | 1 | LI#MICL | |
+
+Note:
+ - unmodded, identical to base Mage
+ - compared to refinements base Mage, loses Death Field and gains Mirrored Clones
+
 # Ranger
 ### Summary
 - Removes Greater Whirlwind and Deathblow (with greater Deathblow)
 - Adds Toughness, Endurance and Racial Nemesis
 - Adds a unique HLA to each kit (including base)
-
 
 ## Base
 
