@@ -109,6 +109,7 @@ Note:
 | Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
 | Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
 | Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Death Field           |                            |   |         | | X                                | 1 | TG#DTHF | |
 | Foresight             |                            |   |         | | X                                | 1 | TG#FORS | |
 | Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
 | Create Flesh Golem    |                            |   |         | | X                                | 1 | TG#GOLE | |
@@ -131,6 +132,7 @@ Note:
 | Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
 | Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
 | Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Death Field           |                            |   |         | | X                                | 1 | TG#DTHF | |
 | Aegis                 |                            |   |         | | X                                | 1 | TG#AEGI | |
 | Foresight             |                            |   |         | | X                                | 1 | TG#FORS | |
 | Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
@@ -152,6 +154,7 @@ Notes:
 | Dragon Breath (rf)    |                            |   |         | | X                                | 1 | TG#DRGB | | casting 3->6
 | Arcane Knowledge      |                            |   |         | | X                                | 1 | TG#CLEA | |
 | Bonus Mage Spells(rf) |                            |   |         | | X (req: Arcane Knowledge)        | 1 | TG#BONU | |
+| Death Field           |                            |   |         | | X                                | 1 | TG#DTHF | |
 | Aegis                 |                            |   |         | | X                                | 1 | TG#AEGI | |
 | Foresight             |                            |   |         | | X                                | 1 | TG#FORS | |
 | Scribe Scrolls        |                            |   |         | | X                                | 1 | LI#SCRB | |
