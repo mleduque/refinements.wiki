@@ -114,6 +114,12 @@ Notes:
  - in unmodded, identical to base ranger
  - compared to (refinements) base ranger, loses war cry and gains animal affinity
 
+## Custom Ranger kits
+
+Refinements
+ - Removes Greater Whirlwind and Deathblow (with greater Deathblow)
+ - Adds Toughness, Endurance, Improved Ambidextry and Racial Nemesis
+
 # Sorcerer
 
 ## Base
