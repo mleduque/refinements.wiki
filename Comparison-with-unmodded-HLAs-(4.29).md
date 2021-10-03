@@ -116,6 +116,8 @@ Notes:
 
 # Sorcerer
 
+## Base
+
 |                       |       Unmodded             |max|         | |  Refinements                     |max|        | | modified
 |--------------------   |----------------------------|---|---------|-|----------------------------------|---|--------|-|---------
 | Bonus lvl 6 slot      |  X                         | * | SPWI928 | |                                  |   |        | | ?
@@ -140,3 +142,7 @@ Notes:
 | Spell Casting Spd Inc |                            |   |         | |  X (req: Casting by Intent)      | 3 | TG#SPSP| |
 | Casting by Intent     |                            |   |         | |  X (req: Inner Focus)            | 1 | TG#CAAW| |
 | Inner Focus           |                            |   |         | |  X                               | 1 | TG#SINF| |
+
+## Dragon Disciple
+
+Identical to base Sorcerer
