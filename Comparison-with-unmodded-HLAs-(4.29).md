@@ -1,4 +1,29 @@
 # Bard
+|                    |       Unmodded           |max|         | |  Refinements                     |max|         | | modified
+|--------------------|--------------------------|---|---------|-|----------------------------------|---|---------|-|---------
+| Alchemy            |  X                       |   | SPCL918 | | X                                |   |         | |
+| Avoid Death        |  X                       |   | SPCL917 | | X (req. Avoid Death)             | 16|         | | adds prerequisite + description change
+| Enhanced Bard Song |  X                       |   | SPCL920 | |                                  |   |         | |
+| Evasion            |  X                       |   | SPCL913 | |                                  |   |         | |
+| Greater Evasion    |  X (req. Evasion)        |   | SPCL914 | |                                  |   |         | |
+| Magic Flute        |  X                       |   | SPCL921 | |                                  |   |         | |
+| Scribe Scrolls     |  X (req. UAI)            |   | SPCL919 | |                                  |   |         | |
+| Set Spike Trap     |  X                       |   | SPCL910 | |                                  |   |         | |
+| Set Exploding Trap |  X                       |   | SPCL911 | |                                  |   |         | |
+| Set Time Trap      |  X                       |   | SPCL912 | |                                  |   |         | |
+| Use Any Item       |  X                       |   | SPCL915 | | X                                |   |         | |
+|--------------------|--------------------------|---|---------|-|----------------------------------|---|---------|-|---------
+| Mass Charm         |                          |   |         | |                                  | 5 | TG#MASS | |
+| Enthralling Melody |                          |   |         | |                                  | 5 | TG#ENTH | |
+| Sound Burst        |                          |   |         | |                                  | 5 | TG#SOUN | |
+| Evasion            |                          |   |         | |                                  | 16| TG#EVAS | | description change
+| Enhanced Bard Song |                          |   |         | |                                  | 1 | LI#EN01 | | self bonuses are reduced
+| Scribe Scrolls     |                          |   |         | |                                  | 16| TG#SCRB | |
+| Lingering Song     |                          |   |         | | X (req Enhanced Bard Song)       |   |         | |
+| Magic Flute        |                          |   |         | |                                  |   |         | |
+|                    |                          |   |         | |                                  |   |         | |
+|                    |                          |   |         | |                                  |   |         | |
+|                    |                          |   |         | |                                  |   |         | |
 
 # Barbarian
 
